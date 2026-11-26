@@ -48,7 +48,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 ## 📜 Papers
 
 ### 🤖 Robotic Foundation Models & VLA
-1. **MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization.**  
+1. **Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models.**  
+   *Zaibin Zhang, Binghao Ran, Yuhan Wu, Zhongbo Zhang, Yifan Wang, Junwei Jiang, Junlan Xiao, Wangcheng Shi, Li Kang, Yiran Qin, Zhenfei Yin, Lijun Wang, Huchuan Lu.* [[abs](https://arxiv.org/abs/2610.06184)], Arxiv 2026.10
+
+2. **MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization.**  
    *Zaibin Zhang, Junlan Xiao, Zhongbo Zhang, Yifan Wang, Li Kang, Yiran Qin, Changxing Xia, Heng Zhou, Talas Fu, Enshen Zhou, Ruimao Zhang, Zhenfei Yin, Huchuan Lu, Lijun Wang.* [[abs](https://arxiv.org/abs/2608.25864)] [[code](https://github.com/zhangzaibin/future-robots)], ECCV 2026
 
 2. **Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups.**  
@@ -116,7 +119,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 
 ### 🤝 Multi-Agent Collaboration Frameworks
-1. **LTLDiff: Finite Linear Temporal Logic-Guided Data Generation and Diffusion Policies for Multi-agent Robotic Manipulation.**  
+1. **Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning.**  
+   *Ruixiao Xu, Wong Lik Hang Kenny, Zhiqian Liu, Jianing Guo, Hanxiao Li, Kejian Shi, Shuning Zhang, Pu Feng, Yongjia Ma, Yuqing Ma, Kai Chen, Qi Dou, Yaodong Yang, Xianglong Liu, Simin Li.* [[abs](https://arxiv.org/abs/2609.36588)] [[code](https://anonymous.4open.science/r/mavla_rft-2BC0/)], Arxiv 2026.09
+
+2. **LTLDiff: Finite Linear Temporal Logic-Guided Data Generation and Diffusion Policies for Multi-agent Robotic Manipulation.**  
    *Chuhan Meng, Haiyan Yin.* [[abs](https://arxiv.org/abs/2609.11043)], Arxiv 2026.09
 
 2. **A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation.**  
@@ -171,7 +177,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 
 ### 📋 Task Planning & Coordination
-1. **From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents.**  
+1. **NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning.**  
+   *Xincheng Tan, Ke Wang, Yining Di, Minfeng Zhu.* [[abs](https://arxiv.org/abs/2611.16671)] [[code](https://github.com/Xincheng-Tan/NSDL)], Arxiv 2026.11
+
+2. **From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents.**  
    *SeungWon Seo, SooBin Lim, Seongrae Noh, Haneul Kim, HyeongYeop Kang.* [[abs](https://arxiv.org/abs/2602.04326)] [[code](https://github.com/ssw03270/PCE_ICLR-26)], ICLR 2026
 
 2. **Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI.**  
@@ -223,7 +232,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 
 ### 🌍 World Models & Generation
-1. **Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation.**  
+1. **MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation.**  
+   *Xianzhe Fan, Chi-Pin Huang, Fu-En Yang, Jing Wang, Yecheng Wu, Yu-Cheng Chou, Johan Bjorck, Linxi "Jim" Fan, Jan Kautz, Yu-Chiang Frank Wang, Zhiding Yu, Hengshuang Zhao, Zhiqi Li.* [[abs](https://arxiv.org/abs/2611.25105)], Arxiv 2026.11
+
+2. **Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation.**  
    *Qwen Team.* [[abs](https://arxiv.org/abs/2606.17030)], Arxiv 2026.06
 
 2. **Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments.**  
