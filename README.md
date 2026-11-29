@@ -48,7 +48,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 ## 📜 Papers
 
 ### 🤖 Robotic Foundation Models & VLA
-1. **Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models.**  
+1. **VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents.**  
+   *Chenglong Zhang, Shuaijun Liu, Feiyang You, Shuyang Hao, Chengyu Wu, Ningxin Su.* [[abs](https://arxiv.org/abs/2610.23018)] [[project](https://nebulis-lab.com/VLA-Fabric/)], Arxiv 2026.10
+
+2. **Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models.**  
    *Zaibin Zhang, Binghao Ran, Yuhan Wu, Zhongbo Zhang, Yifan Wang, Junwei Jiang, Junlan Xiao, Wangcheng Shi, Li Kang, Yiran Qin, Zhenfei Yin, Lijun Wang, Huchuan Lu.* [[abs](https://arxiv.org/abs/2610.06184)], Arxiv 2026.10
 
 2. **MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization.**  
@@ -119,7 +122,13 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 
 ### 🤝 Multi-Agent Collaboration Frameworks
-1. **Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning.**  
+1. **CoRE: Learning Collaboration-Role Experts for Decentralized Collaborative Manipulation with One Policy.**  
+   *Yanan Zhou, Zhaoyan Qian, Zihao Li, Mingyuan Ba, Ranpeng Qiu, Weiming Zhi.* [[abs](https://arxiv.org/abs/2610.07752)] [[project](https://aus.bot/research/core/)], Arxiv 2026.10
+
+2. **DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication.**  
+   *Hanchu Zhou, Dechen Gao, Hang Wang, Brendan Lynch, Boqi Zhao, Qiyao Ma, Raman Goyal, Junshan Zhang.* [[abs](https://arxiv.org/abs/2610.02161)], Arxiv 2026.10
+
+3. **Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning.**  
    *Ruixiao Xu, Wong Lik Hang Kenny, Zhiqian Liu, Jianing Guo, Hanxiao Li, Kejian Shi, Shuning Zhang, Pu Feng, Yongjia Ma, Yuqing Ma, Kai Chen, Qi Dou, Yaodong Yang, Xianglong Liu, Simin Li.* [[abs](https://arxiv.org/abs/2609.36588)] [[code](https://anonymous.4open.science/r/mavla_rft-2BC0/)], Arxiv 2026.09
 
 2. **LTLDiff: Finite Linear Temporal Logic-Guided Data Generation and Diffusion Policies for Multi-agent Robotic Manipulation.**  
