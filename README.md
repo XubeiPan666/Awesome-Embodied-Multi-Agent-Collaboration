@@ -99,7 +99,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 15. **Stable Language Guidance for Vision-Language-Action Models.**  
    *Zhihao Zhan, Yuhao Chen, Jiaying Zhou, Qinhan Lv, Hao Liu, Keze Wang, Liang Lin, Guangrun Wang.* [[abs](https://arxiv.org/abs/2601.04052)], Arxiv 2026.01
 
-16. **Towards Generalizable Robotic Manipulation in Dynamic Environments.**  
+16. **SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse.**  
+    *Xuanran Zhai, Zekai Huang, Longyan Wu, Qianyou Zhao, Qiaojun Yu, Jieji Ren, Ce Hao, Harold Soh.* [[abs](https://arxiv.org/abs/2603.03836)] [[project](https://clear-nus.github.io/blog/skillvla)], Arxiv 2026.03
+
+17. **Towards Generalizable Robotic Manipulation in Dynamic Environments.**  
    *Heng Fang, Shangru Li, Shuhan Wang, Xuanyang Xi, Dingkang Liang, Xiang Bai.* [[abs](https://arxiv.org/abs/2603.15620)] [[project](https://h-embodvis.github.io/DOMINO/)] [[code](https://github.com/H-EmbodVis/DOMINO)], ECCV 2026
 
 17. **VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling.**  
@@ -122,7 +125,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 
 
 ### 🤝 Multi-Agent Collaboration Frameworks
-1. **CoRE: Learning Collaboration-Role Experts for Decentralized Collaborative Manipulation with One Policy.**  
+1. **RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time.**  
+   *Changxuan Fan, Zhongwei Xie, Boyi Zhang, Shaoli Hu, Chang Xu, Xiyu Ren, Yufei Li, Qiao Xiao, Huihao Jing, Kawai Chung, Wenbin Hu, Hongyu Luo, Lingyun Xie, Yisen Gao, Chunyang Li, Haoyu Huang, Wuganjing Song, Yuxuan Liu, Chiu Yeung Tang, Fangneng Zhan, Xi Yang.* [[abs](https://arxiv.org/abs/2611.22138)], Arxiv 2026.11
+
+2. **CoRE: Learning Collaboration-Role Experts for Decentralized Collaborative Manipulation with One Policy.**  
    *Yanan Zhou, Zhaoyan Qian, Zihao Li, Mingyuan Ba, Ranpeng Qiu, Weiming Zhi.* [[abs](https://arxiv.org/abs/2610.07752)] [[project](https://aus.bot/research/core/)], Arxiv 2026.10
 
 2. **DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication.**  
@@ -164,7 +170,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 11. **RoboOS: A Hierarchical Embodied Framework for Cross-Embodiment and Multi-Agent Collaboration.**  
     *Huajie Tan, Xiaoshuai Hao, Cheng Chi, Minglan Lin, Yaoxu Lyu, Mingyu Cao, Dong Liang, Zhuo Chen, Mengsi Lyu, Cheng Peng, Chenrui He, Yulong Ao, Yonghua Lin, Pengwei Wang, Zhongyuan Wang, Shanghang Zhang.* [[abs](https://arxiv.org/abs/2505.03673)] [[code](https://github.com/FlagOpen/RoboOS)], Arxiv 2025.05
 
-12. **RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints.**  
+12. **Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation.**  
+    *Chengyang He, Gadiel Sznaier Camps, Xu Liu, Mac Schwager, Guillaume Sartoretti.* [[abs](https://arxiv.org/abs/2505.09144)] [[project](https://stanfordmsl.github.io/LatentToM/)], Arxiv 2025.05
+
+13. **RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints.**  
     *Yiran Qin, Li Kang, Xiufeng Song, Zhenfei Yin, Xiaohong Liu, Xihui Liu, Ruimao Zhang, Lei Bai.* [[abs](https://arxiv.org/abs/2503.16408)] [[code](https://github.com/MARS-EAI/RoboFactory)], ICCV 2025
 
 13. **Building Cooperative Embodied Agents Modularly with Large Language Models.**  
