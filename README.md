@@ -75,7 +75,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 7. **LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models.**  
    *Rongxu Cui, Zongzheng Zhang, Jingrui Pang, Haohan Chi, Jinbang Guo, Saining Zhang, Shaoxuan Xie, Xin Jin, Yao Mu, Jiaolong Yang, Guocai Yao, Xianyuan Zhan, Ya-Qin Zhang, Hao Zhao.* [[abs](https://arxiv.org/abs/2606.23686)] [[project](https://libero-safety.github.io/)], ECCV 2026
 
-8. **T-Rex: Tactile-Reactive Dexterous Manipulation.**  
+8. **SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model.**  
+   *Kai Tang, Peidong Jia, Zhong Chu, Jiajun Cao, Jixian Wu, Bohua Zhang, Rui Ma, Fangyuan Zhao, Sixiang Chen, Yichen Guo, Xiaowei Chi, Chun-Kai Fan, Kevin Zhang, Jinchang Xu, Fubing Yang, Weishi Mi, Xiaozhu Ju, Jian Tang, Shanghang Zhang.* [[abs](https://arxiv.org/abs/2606.20698)], CoRL 2026
+
+9. **T-Rex: Tactile-Reactive Dexterous Manipulation.**  
    *Dantong Niu, Zhuoyang Liu, Zekai Wang, Boning Shao, Zhao-Heng Yin, Anirudh Pai, et al.* [[abs](https://arxiv.org/abs/2606.17055)] [[project](https://tactile-rex.github.io/)] [[code](https://github.com/ZhuoyangLiu2005/T-Rex)], Arxiv 2026.06
 
 9. **What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents.**  
@@ -128,7 +131,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 1. **RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time.**  
    *Changxuan Fan, Zhongwei Xie, Boyi Zhang, Shaoli Hu, Chang Xu, Xiyu Ren, Yufei Li, Qiao Xiao, Huihao Jing, Kawai Chung, Wenbin Hu, Hongyu Luo, Lingyun Xie, Yisen Gao, Chunyang Li, Haoyu Huang, Wuganjing Song, Yuxuan Liu, Chiu Yeung Tang, Fangneng Zhan, Xi Yang.* [[abs](https://arxiv.org/abs/2611.22138)], Arxiv 2026.11
 
-2. **CoRE: Learning Collaboration-Role Experts for Decentralized Collaborative Manipulation with One Policy.**  
+2. **Before We Act: Learning Action-Conditioned Team-Response Beliefs for Decentralized Multi-Robot Manipulation.**  
+   *Zihao Li, Yanan Zhou, Ranpeng Qiu, Guoqiang Ren, Weiming Zhi.* [[abs](https://arxiv.org/abs/2610.14551)] [[project](https://jeong-zju.github.io/care/)], Arxiv 2026.10
+
+3. **CoRE: Learning Collaboration-Role Experts for Decentralized Collaborative Manipulation with One Policy.**  
    *Yanan Zhou, Zhaoyan Qian, Zihao Li, Mingyuan Ba, Ranpeng Qiu, Weiming Zhi.* [[abs](https://arxiv.org/abs/2610.07752)] [[project](https://aus.bot/research/core/)], Arxiv 2026.10
 
 2. **DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication.**  
@@ -198,7 +204,10 @@ Whether you're a researcher, developer, or enthusiast, this is your go-to hub fo
 1. **NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning.**  
    *Xincheng Tan, Ke Wang, Yining Di, Minfeng Zhu.* [[abs](https://arxiv.org/abs/2611.16671)] [[code](https://github.com/Xincheng-Tan/NSDL)], Arxiv 2026.11
 
-2. **From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents.**  
+2. **BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation.**  
+   *Kun Chu, Xufeng Zhao, Jan-Gerrit Habekost, Cornelius Weber, Stefan Wermter.* [[abs](https://arxiv.org/abs/2611.15317)] [[code](https://github.com/Kchu/BiPOP)], Arxiv 2026.11
+
+3. **From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents.**  
    *SeungWon Seo, SooBin Lim, Seongrae Noh, Haneul Kim, HyeongYeop Kang.* [[abs](https://arxiv.org/abs/2602.04326)] [[code](https://github.com/ssw03270/PCE_ICLR-26)], ICLR 2026
 
 2. **Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI.**  
